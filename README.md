@@ -10,7 +10,7 @@
 | 02 | Danh sách | Buoi02_DanhSach | Đã Nộp |
 | 03 | Stack và Queue | Buoi03_Stack_Queue | Đã Nộp |
 | 04 | Cây | Buoi04_Cay | Đã Nộp |
-| 05 | Sắp xếp | Buoi05_SapXep | Chưa nộp |
-| 06 | Tìm kiếm | Buoi06_TimKiem | Chưa nộp |
+| 05 | Sắp xếp | Buoi05_SapXep | Đã Nộp |
+| 06 | Tìm kiếm | Buoi06_TimKiem | Đã Nộp |
 | BTL | Bài tập lớn | BaiTapLon | Chưa nộp |
 
